@@ -1,5 +1,6 @@
 # Artifact Documentation :
-## Artifacts describe forms, documents, or otherwise which can be used and structured in the process flow of work
+
+### Artifacts describe forms, documents, or otherwise which can be used and structured in the process flow of work
 
 As example from our case:
 
@@ -8,9 +9,9 @@ A room creator create a **room**
 A user can them join that room. The room's imagery can be edited, e.g. "Coffee Room" environment, "Opera Theatre", "Old Time" Theatre, "Western" Theatre, etc. etc.
 
 
-Documented artifacts:
-
 ***
+
+Documented artifacts:
 
 **User props** -- e.g. a tomato to throw on stage (props enabled/disabled by checkbox)
 
